@@ -1,0 +1,128 @@
+/* Основные настройки страницы */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+header {
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* Контейнер для контента */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Блок для каждого класса */
+.grade-block {
+    background: white;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+.grade-block:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Заголовок класса (синяя полоса) */
+.grade-header {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 25px;
+    font-size: 1.4em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.grade-header span {
+    font-size: 0.8em;
+    opacity: 0.8;
+    font-weight: normal;
+}
+
+/* Сетка карточек материалов */
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 25px;
+    background-color: #fff;
+}
+
+/* Карточка материала */
+.material-card {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    text-decoration: none; /* Убираем подчеркивание ссылки */
+    display: block;
+}
+
+.material-card:hover {
+    background: #e3f2fd;
+    border-color: #3498db;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.2);
+}
+
+/* Иконки */
+.icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Текст ссылки */
+.material-card .link-text {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 600px) {
+    .materials-grid {
+        grid-template-columns: 1fr 1fr; /* 2 колонки на телефоне */
+        gap: 10px;
+    }
+    .material-card {
+        padding: 10px;
+    }
+    .icon {
+        font-size: 24px;
+    }
+    .grade-header {
+        font-size: 1.1em;
+    }
+}

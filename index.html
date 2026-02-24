@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт учителя информатики</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 0; color: #333; }
+        header { background: linear-gradient(135deg, #2c3e50, #4ca1af); color: white; padding: 40px 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        header p { margin-top: 10px; font-size: 1.2em; opacity: 0.9; }
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        .grade-block { background: white; margin-bottom: 30px; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+        .grade-header { background-color: #3498db; color: white; padding: 15px 25px; font-size: 1.4em; font-weight: bold; }
+        .materials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 25px; }
+        .material-card { background: #f8f9fa; border: 1px solid #e9ecef; padding: 20px; border-radius: 8px; text-align: center; transition: all 0.3s ease; text-decoration: none; color: #2c3e50; font-weight: 600; display: block; }
+        .material-card:hover { background: #e3f2fd; border-color: #3498db; transform: translateY(-3px); box-shadow: 0 4px 8px rgba(52, 152, 219, 0.2); }
+        .icon { font-size: 32px; margin-bottom: 10px; display: block; }
+        @media (max-width: 600px) { .materials-grid { grid-template-columns: 1fr 1fr; gap: 10px; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Кабинет Информатики</h1>
+    <p>Учебные материалы для 5-11 классов</p>
+</header>
+
+<div class="container">
+
+    <!-- 5 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">5 КЛАСС</div>
+        <div class="materials-grid">
+            <!-- ⚠️ ССЫЛКИ ВЕДУТ НА index.html ВНУТРИ ПАПОК -->
+            <a href="5_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="5_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты
+            </a>
+            <a href="5_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="5_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+    <!-- 6 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">6 КЛАСС</div>
+        <div class="materials-grid">
+            <a href="6_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="6_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты
+            </a>
+            <a href="6_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="6_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+    <!-- 7 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">7 КЛАСС</div>
+        <div class="materials-grid">
+            <a href="7_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="7_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты
+            </a>
+            <a href="7_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="7_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+    <!-- 8 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">8 КЛАСС</div>
+        <div class="materials-grid">
+            <a href="8_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="8_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты
+            </a>
+            <a href="8_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="8_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+    <!-- 9 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">9 КЛАСС</div>
+        <div class="materials-grid">
+            <a href="9_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="9_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты
+            </a>
+            <a href="9_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="9_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+    <!-- 10 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">10 КЛАСС</div>
+        <div class="materials-grid">
+            <a href="10_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="10_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты
+            </a>
+            <a href="10_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="10_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+    <!-- 11 КЛАСС -->
+    <div class="grade-block">
+        <div class="grade-header">11 КЛАСС</div>
+        <div class="materials-grid">
+            <a href="11_klass/presentations/index.html" class="material-card">
+                <span class="icon">📽️</span> Презентации
+            </a>
+            <a href="11_klass/tests/index.html" class="material-card">
+                <span class="icon">📝</span> Тесты (ЕГЭ)
+            </a>
+            <a href="11_klass/practice/index.html" class="material-card">
+                <span class="icon">💻</span> Практика
+            </a>
+            <a href="11_klass/lessons/index.html" class="material-card">
+                <span class="icon">📖</span> Конспекты
+            </a>
+        </div>
+    </div>
+
+</div>
+
+<footer style="text-align: center; padding: 20px; color: #777;">
+    &copy; 2024 Учебный портал учителя информатики
+</footer>
+
+</body>
+</html>
